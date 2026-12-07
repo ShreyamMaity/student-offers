@@ -240,6 +240,7 @@ Experience an advanced career journey with us! 🚀
 |[Realme](https://www.realme.com/eu/student-discount)|5% extra Disocunt on phones and gadgets|Electronics|
 |[Youtube](https://www.youtube.com/premium/student)| 1-month free trial and ₹79.00/month after trail|Streaming|
 |[Perplexity](https://www.perplexity.ai/backtoschool)| Perplexity 1-Year Free Pro Subscription for Eligible Colleges|AI-powered research|
+|[Liite](https://liite.co/education)|60% off yearly Pro and Business for students and educators ($28.80/year instead of $72), verified with a school email|Website and link-in-bio builder|
 
 <!--END_SECTION:cp-->
 
