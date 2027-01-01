@@ -199,3 +199,4 @@
 |[Requestly](https://requestly.com/github-education/)|Free 1-year Requestly Professional (worth $270) via GitHub Student Pack|Developers Tools|
 |[PDF2GO](https://www.pdf2go.com/solution/education)| PDF2GO 1-Year Free Education Subscription for Students and Teachers in Colleges,Universities|Productivity|
 |[Gemini](https://gemini.google/students/?hl=en-IN)|Gemini 1-Year free Pro Subscription, NotebookLM, 2TB storage|AI|
+|[JustMac.app](https://justmac.app/en/mac-for-students)|10% off one payment for renting a real Mac in the browser (by the day or week) to build iOS apps with Xcode, code STUDENT10|Development|
